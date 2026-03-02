@@ -1,0 +1,2001 @@
+item_id,category,cuisine,price,popularity
+1,Beverage,Italian,428,0.183
+2,Dessert,Mexican,100,0.156
+3,Beverage,Fast Food,410,0.459
+4,Main,Italian,439,0.708
+5,Side,Mexican,337,0.722
+6,Side,Biryani,465,0.182
+7,Main,North Indian,393,0.525
+8,Dessert,North Indian,128,0.525
+9,Beverage,South Indian,267,0.366
+10,Side,Biryani,254,0.618
+11,Dessert,Fast Food,323,0.592
+12,Beverage,Mexican,386,0.68
+13,Main,Fast Food,353,0.949
+14,Dessert,Biryani,321,0.385
+15,Side,Mexican,465,0.684
+16,Beverage,Italian,343,0.034
+17,Side,North Indian,499,0.182
+18,Dessert,South Indian,469,0.208
+19,Dessert,Biryani,270,0.842
+20,Dessert,South Indian,281,0.895
+21,Side,Fast Food,383,0.327
+22,Side,Fast Food,331,0.045
+23,Dessert,Mexican,287,0.747
+24,Beverage,Mexican,359,0.357
+25,Dessert,Italian,459,0.276
+26,Main,Fast Food,380,0.075
+27,Beverage,North Indian,423,0.395
+28,Dessert,Desserts,142,0.815
+29,Main,Desserts,242,0.79
+30,Beverage,Mexican,310,0.651
+31,Dessert,Fast Food,280,0.623
+32,Side,North Indian,127,0.371
+33,Side,Desserts,372,0.73
+34,Dessert,Biryani,114,0.472
+35,Main,Fast Food,210,0.761
+36,Side,Fast Food,334,0.256
+37,Beverage,North Indian,286,0.428
+38,Side,Italian,258,0.031
+39,Beverage,North Indian,131,0.563
+40,Dessert,Biryani,486,0.604
+41,Beverage,Chinese,108,0.229
+42,Dessert,Fast Food,266,0.695
+43,Dessert,South Indian,249,0.808
+44,Main,Mexican,213,0.457
+45,Dessert,Italian,419,0.893
+46,Beverage,Desserts,427,0.356
+47,Side,North Indian,464,0.228
+48,Side,North Indian,195,0.353
+49,Beverage,Fast Food,277,0.511
+50,Main,Biryani,244,0.692
+51,Side,Italian,231,0.943
+52,Side,Desserts,175,0.558
+53,Dessert,North Indian,397,0.972
+54,Dessert,Italian,374,0.497
+55,Main,Mexican,192,0.998
+56,Beverage,North Indian,81,0.503
+57,Side,Fast Food,303,0.908
+58,Beverage,Biryani,209,0.531
+59,Side,Desserts,277,0.242
+60,Dessert,Fast Food,282,0.37
+61,Main,Fast Food,373,0.368
+62,Dessert,South Indian,277,0.399
+63,Beverage,Desserts,223,0.835
+64,Dessert,Chinese,405,0.696
+65,Beverage,Italian,331,0.678
+66,Beverage,South Indian,226,0.349
+67,Beverage,Italian,496,0.398
+68,Beverage,South Indian,439,0.138
+69,Dessert,North Indian,230,0.541
+70,Side,Chinese,342,0.66
+71,Side,Desserts,139,0.261
+72,Main,Desserts,333,0.897
+73,Main,Desserts,88,0.279
+74,Beverage,Desserts,287,0.897
+75,Dessert,Biryani,199,0.888
+76,Dessert,Chinese,192,0.162
+77,Side,Desserts,419,0.581
+78,Dessert,Biryani,178,0.974
+79,Side,Desserts,445,0.549
+80,Side,Chinese,287,0.994
+81,Dessert,North Indian,147,0.237
+82,Main,Desserts,483,0.366
+83,Dessert,Fast Food,274,0.658
+84,Main,Desserts,450,0.636
+85,Side,Biryani,237,0.973
+86,Main,Chinese,343,0.631
+87,Side,Mexican,365,0.645
+88,Beverage,Desserts,396,0.499
+89,Dessert,Chinese,271,0.645
+90,Main,Italian,299,0.47
+91,Side,Mexican,85,0.37
+92,Main,Mexican,359,0.331
+93,Side,Mexican,174,0.964
+94,Main,Italian,270,0.306
+95,Dessert,Fast Food,240,0.317
+96,Dessert,South Indian,360,0.395
+97,Side,South Indian,402,0.57
+98,Dessert,South Indian,367,0.671
+99,Beverage,South Indian,206,0.518
+100,Side,South Indian,352,0.849
+101,Main,Chinese,325,0.359
+102,Main,South Indian,326,0.42
+103,Side,North Indian,487,0.913
+104,Side,Fast Food,392,0.628
+105,Dessert,North Indian,343,0.702
+106,Dessert,Biryani,450,0.338
+107,Dessert,South Indian,401,0.438
+108,Beverage,Biryani,130,0.466
+109,Beverage,Biryani,204,0.839
+110,Side,Biryani,384,0.037
+111,Side,Fast Food,133,0.537
+112,Main,North Indian,343,0.77
+113,Dessert,Italian,84,0.457
+114,Side,Mexican,451,0.411
+115,Beverage,Fast Food,387,0.133
+116,Side,Italian,185,0.323
+117,Main,Desserts,398,0.434
+118,Side,Fast Food,425,0.025
+119,Main,Biryani,358,0.428
+120,Dessert,Mexican,208,0.173
+121,Main,Fast Food,369,0.24
+122,Side,Desserts,168,0.66
+123,Main,North Indian,351,0.517
+124,Dessert,Fast Food,148,0.612
+125,Beverage,Chinese,155,0.566
+126,Beverage,Mexican,165,0.014
+127,Side,Italian,148,0.094
+128,Side,Biryani,283,0.017
+129,Side,Desserts,420,0.473
+130,Main,Biryani,301,0.65
+131,Side,South Indian,325,0.635
+132,Side,Italian,302,0.015
+133,Beverage,South Indian,175,0.856
+134,Main,Mexican,83,0.616
+135,Dessert,Fast Food,337,0.027
+136,Dessert,Desserts,419,0.575
+137,Side,Chinese,459,0.129
+138,Main,Chinese,180,0.626
+139,Main,North Indian,247,0.905
+140,Dessert,Mexican,476,0.215
+141,Side,South Indian,332,0.094
+142,Beverage,Fast Food,416,0.656
+143,Main,South Indian,169,0.341
+144,Beverage,North Indian,470,0.118
+145,Main,South Indian,154,0.877
+146,Dessert,North Indian,356,0.968
+147,Dessert,South Indian,436,0.751
+148,Dessert,Chinese,256,0.732
+149,Dessert,South Indian,175,0.341
+150,Side,Desserts,116,0.239
+151,Beverage,Mexican,358,0.755
+152,Main,Biryani,352,0.534
+153,Dessert,Desserts,296,0.32
+154,Beverage,Chinese,256,0.053
+155,Main,North Indian,482,0.091
+156,Beverage,Italian,285,0.677
+157,Dessert,Chinese,446,0.083
+158,Main,Chinese,475,0.329
+159,Beverage,Mexican,132,0.792
+160,Main,Fast Food,188,0.931
+161,Side,Fast Food,477,0.55
+162,Main,Chinese,294,0.546
+163,Beverage,South Indian,318,0.143
+164,Side,South Indian,480,0.101
+165,Beverage,Biryani,220,0.223
+166,Main,South Indian,362,0.706
+167,Main,Mexican,244,0.233
+168,Dessert,Desserts,444,0.371
+169,Dessert,North Indian,406,0.986
+170,Dessert,Italian,149,0.708
+171,Beverage,Mexican,443,0.558
+172,Beverage,South Indian,425,0.33
+173,Side,Chinese,252,0.011
+174,Dessert,Biryani,137,0.741
+175,Dessert,Mexican,462,0.649
+176,Main,Chinese,427,0.962
+177,Beverage,Italian,448,0.083
+178,Main,Biryani,196,0.963
+179,Dessert,Mexican,239,0.556
+180,Beverage,Mexican,159,0.528
+181,Beverage,Italian,308,0.253
+182,Beverage,Italian,481,0.166
+183,Main,Biryani,222,0.455
+184,Main,Biryani,453,0.384
+185,Beverage,North Indian,91,0.959
+186,Dessert,Desserts,437,0.456
+187,Dessert,Mexican,87,0.17
+188,Dessert,South Indian,215,0.353
+189,Side,Italian,299,0.36
+190,Dessert,Desserts,490,0.698
+191,Main,North Indian,496,0.411
+192,Main,Italian,319,0.163
+193,Side,Chinese,332,0.941
+194,Beverage,Desserts,276,0.613
+195,Side,South Indian,391,0.877
+196,Beverage,Mexican,84,0.026
+197,Main,Biryani,144,0.48
+198,Beverage,North Indian,346,0.594
+199,Beverage,North Indian,421,0.829
+200,Main,Mexican,496,0.469
+201,Beverage,Fast Food,464,0.014
+202,Beverage,Biryani,276,1.0
+203,Side,Chinese,102,0.769
+204,Main,South Indian,162,0.247
+205,Side,North Indian,445,0.251
+206,Main,Mexican,339,0.229
+207,Main,Desserts,367,0.047
+208,Beverage,Desserts,118,0.672
+209,Side,Biryani,197,0.831
+210,Side,Italian,133,0.968
+211,Side,Biryani,330,0.403
+212,Dessert,Fast Food,382,0.421
+213,Main,Mexican,477,0.704
+214,Beverage,Fast Food,271,0.015
+215,Side,South Indian,177,0.637
+216,Beverage,Chinese,387,0.547
+217,Main,Desserts,414,0.397
+218,Beverage,South Indian,130,0.698
+219,Main,Italian,217,0.927
+220,Side,North Indian,419,0.459
+221,Side,Biryani,132,0.347
+222,Side,Chinese,122,0.24
+223,Beverage,Fast Food,328,0.46
+224,Dessert,Fast Food,453,0.698
+225,Dessert,Desserts,467,0.346
+226,Beverage,Desserts,274,0.515
+227,Dessert,South Indian,140,0.192
+228,Beverage,Mexican,84,0.345
+229,Side,Mexican,101,0.089
+230,Main,Mexican,312,0.356
+231,Side,South Indian,157,0.33
+232,Beverage,North Indian,361,0.799
+233,Main,Biryani,318,0.512
+234,Beverage,Fast Food,127,0.061
+235,Side,Italian,336,0.085
+236,Beverage,Mexican,259,0.209
+237,Beverage,Desserts,293,0.236
+238,Dessert,Fast Food,157,0.463
+239,Main,South Indian,93,0.148
+240,Beverage,Fast Food,82,0.895
+241,Side,Chinese,318,0.03
+242,Side,South Indian,373,0.533
+243,Beverage,Desserts,198,0.377
+244,Side,Fast Food,352,0.211
+245,Side,Biryani,379,0.233
+246,Main,Italian,104,0.679
+247,Beverage,North Indian,188,0.48
+248,Dessert,Fast Food,113,0.558
+249,Dessert,North Indian,315,0.128
+250,Main,Mexican,85,0.9
+251,Dessert,South Indian,394,0.987
+252,Main,North Indian,368,0.008
+253,Main,Biryani,149,0.246
+254,Dessert,Biryani,410,0.088
+255,Side,Fast Food,231,0.897
+256,Beverage,Chinese,322,0.018
+257,Main,Italian,487,0.112
+258,Side,Italian,299,0.917
+259,Beverage,Biryani,197,0.258
+260,Dessert,Biryani,141,0.929
+261,Beverage,Chinese,471,0.477
+262,Main,Italian,212,0.187
+263,Side,Italian,354,0.2
+264,Dessert,North Indian,219,0.115
+265,Side,Biryani,399,0.087
+266,Side,Chinese,435,0.321
+267,Beverage,North Indian,469,0.337
+268,Side,Mexican,486,0.549
+269,Side,Mexican,247,0.81
+270,Main,Fast Food,180,0.003
+271,Main,Chinese,478,0.472
+272,Beverage,Chinese,173,0.107
+273,Main,Biryani,315,0.409
+274,Main,Desserts,216,0.205
+275,Beverage,Chinese,80,0.741
+276,Side,Italian,399,0.782
+277,Beverage,North Indian,308,0.202
+278,Side,Chinese,292,0.186
+279,Beverage,Chinese,157,0.523
+280,Dessert,North Indian,316,0.588
+281,Side,Desserts,407,0.439
+282,Side,Desserts,258,0.624
+283,Main,Fast Food,142,0.503
+284,Main,North Indian,304,0.391
+285,Side,Biryani,388,0.906
+286,Beverage,Fast Food,277,0.94
+287,Beverage,Chinese,121,0.139
+288,Beverage,Fast Food,236,0.495
+289,Side,Fast Food,490,0.789
+290,Side,North Indian,176,0.707
+291,Beverage,Fast Food,368,0.034
+292,Side,South Indian,89,0.494
+293,Side,North Indian,197,0.821
+294,Beverage,Fast Food,307,0.457
+295,Dessert,Desserts,94,0.797
+296,Main,Mexican,126,0.409
+297,Main,South Indian,490,0.641
+298,Beverage,Italian,371,0.716
+299,Beverage,Mexican,227,0.182
+300,Side,Desserts,117,0.227
+301,Beverage,Fast Food,425,0.947
+302,Dessert,South Indian,220,0.139
+303,Side,North Indian,190,0.726
+304,Beverage,Italian,435,0.919
+305,Main,Desserts,372,0.707
+306,Side,North Indian,171,0.374
+307,Main,Biryani,130,0.736
+308,Dessert,North Indian,293,0.911
+309,Main,Biryani,180,0.985
+310,Side,Italian,261,0.837
+311,Main,Fast Food,134,0.227
+312,Beverage,Mexican,388,0.335
+313,Dessert,North Indian,196,0.604
+314,Beverage,Fast Food,323,0.537
+315,Beverage,Biryani,465,0.466
+316,Beverage,South Indian,426,0.452
+317,Beverage,Chinese,443,0.913
+318,Side,Desserts,104,0.498
+319,Side,Mexican,423,0.311
+320,Main,Fast Food,229,0.22
+321,Side,Mexican,128,0.178
+322,Dessert,North Indian,256,0.557
+323,Side,Italian,142,0.997
+324,Main,Fast Food,336,0.31
+325,Side,Fast Food,458,0.8
+326,Side,Desserts,237,0.191
+327,Main,Mexican,365,0.837
+328,Beverage,South Indian,336,0.776
+329,Beverage,South Indian,273,0.534
+330,Main,South Indian,301,0.56
+331,Beverage,Italian,464,0.334
+332,Beverage,Fast Food,210,0.373
+333,Side,Chinese,445,0.527
+334,Main,Fast Food,134,0.156
+335,Side,Fast Food,428,0.408
+336,Main,Fast Food,402,0.231
+337,Beverage,Fast Food,407,0.104
+338,Beverage,Mexican,146,0.887
+339,Dessert,Fast Food,343,0.099
+340,Dessert,Desserts,157,0.603
+341,Side,Chinese,479,0.397
+342,Main,Biryani,477,0.293
+343,Dessert,South Indian,86,0.633
+344,Main,Fast Food,164,0.027
+345,Main,Chinese,115,0.643
+346,Side,South Indian,464,0.817
+347,Dessert,Chinese,313,0.825
+348,Beverage,Fast Food,198,0.268
+349,Main,Mexican,335,0.552
+350,Side,Mexican,434,0.948
+351,Side,Italian,359,0.114
+352,Side,Desserts,138,0.895
+353,Dessert,Desserts,288,0.485
+354,Main,Biryani,88,0.542
+355,Main,North Indian,438,0.218
+356,Side,Chinese,83,0.132
+357,Main,Mexican,177,0.272
+358,Beverage,Biryani,225,0.53
+359,Side,Italian,120,0.274
+360,Main,Mexican,232,0.497
+361,Dessert,Fast Food,196,0.011
+362,Main,Chinese,392,0.266
+363,Beverage,Desserts,177,0.601
+364,Main,Mexican,473,0.914
+365,Side,Mexican,269,0.519
+366,Dessert,South Indian,389,0.738
+367,Beverage,Mexican,371,0.771
+368,Main,Mexican,346,0.289
+369,Dessert,Italian,192,0.722
+370,Dessert,Chinese,389,0.476
+371,Beverage,Desserts,325,0.135
+372,Dessert,North Indian,329,0.031
+373,Dessert,Chinese,306,0.842
+374,Main,Biryani,444,0.155
+375,Main,South Indian,152,0.075
+376,Main,North Indian,296,0.705
+377,Dessert,South Indian,104,0.246
+378,Beverage,South Indian,308,0.002
+379,Beverage,Biryani,181,0.59
+380,Beverage,Mexican,123,0.807
+381,Main,Mexican,96,0.95
+382,Beverage,North Indian,382,0.087
+383,Dessert,Desserts,418,0.732
+384,Main,North Indian,294,0.724
+385,Dessert,Biryani,279,0.25
+386,Main,Italian,222,0.693
+387,Main,Mexican,105,0.039
+388,Side,Desserts,278,0.999
+389,Side,Mexican,165,0.915
+390,Side,Fast Food,196,0.731
+391,Beverage,Desserts,407,0.971
+392,Beverage,Mexican,161,0.745
+393,Dessert,Fast Food,481,0.522
+394,Beverage,North Indian,93,0.596
+395,Beverage,Italian,267,0.481
+396,Beverage,Mexican,250,0.34
+397,Beverage,Fast Food,443,0.572
+398,Dessert,North Indian,83,0.791
+399,Main,Mexican,289,0.52
+400,Main,South Indian,187,0.233
+401,Beverage,Chinese,249,0.99
+402,Beverage,Fast Food,348,0.529
+403,Dessert,Desserts,306,0.07
+404,Side,Italian,108,0.767
+405,Main,Biryani,324,0.48
+406,Dessert,Desserts,315,0.984
+407,Side,Biryani,488,0.336
+408,Dessert,Mexican,144,0.239
+409,Beverage,Mexican,221,0.297
+410,Side,Italian,225,0.234
+411,Main,Desserts,272,0.91
+412,Beverage,North Indian,478,0.384
+413,Dessert,Italian,219,0.956
+414,Main,Mexican,459,0.418
+415,Dessert,Fast Food,381,0.601
+416,Side,Mexican,305,0.167
+417,Dessert,Italian,138,0.402
+418,Main,Fast Food,389,0.608
+419,Main,Biryani,409,0.047
+420,Main,South Indian,320,0.957
+421,Dessert,Biryani,84,0.058
+422,Beverage,Fast Food,256,0.518
+423,Dessert,South Indian,320,0.174
+424,Side,Chinese,257,0.491
+425,Main,Desserts,82,0.816
+426,Side,Mexican,199,0.748
+427,Main,North Indian,147,0.58
+428,Side,Chinese,184,0.391
+429,Beverage,Italian,108,0.889
+430,Main,South Indian,411,0.035
+431,Beverage,Desserts,104,0.551
+432,Beverage,South Indian,203,0.373
+433,Dessert,Chinese,468,0.049
+434,Side,Biryani,116,0.22
+435,Main,Italian,160,0.062
+436,Main,Desserts,397,0.592
+437,Side,Chinese,135,0.662
+438,Dessert,Chinese,316,0.734
+439,Dessert,Chinese,415,0.658
+440,Main,Chinese,138,0.16
+441,Main,Chinese,124,0.697
+442,Side,Italian,270,0.699
+443,Dessert,Fast Food,212,0.881
+444,Side,North Indian,110,0.826
+445,Side,Desserts,442,0.229
+446,Beverage,Fast Food,161,0.818
+447,Side,Mexican,91,0.006
+448,Dessert,Mexican,125,0.326
+449,Main,North Indian,439,0.26
+450,Dessert,Desserts,423,0.819
+451,Dessert,Biryani,493,0.018
+452,Main,Desserts,398,0.392
+453,Beverage,Biryani,116,0.103
+454,Dessert,Italian,431,0.771
+455,Dessert,Chinese,271,0.708
+456,Side,North Indian,473,0.474
+457,Side,South Indian,199,0.046
+458,Side,Biryani,271,0.676
+459,Dessert,Italian,330,0.13
+460,Main,Italian,86,0.066
+461,Main,Biryani,446,0.489
+462,Beverage,Chinese,137,0.001
+463,Side,Biryani,305,0.997
+464,Main,Chinese,476,0.854
+465,Beverage,Fast Food,364,0.694
+466,Dessert,Desserts,209,0.773
+467,Dessert,Biryani,106,0.868
+468,Side,Italian,171,0.731
+469,Beverage,Desserts,436,0.639
+470,Side,Chinese,466,0.312
+471,Side,Italian,94,0.746
+472,Beverage,Desserts,360,0.715
+473,Side,Fast Food,287,0.543
+474,Dessert,Biryani,224,0.091
+475,Dessert,Fast Food,106,0.845
+476,Dessert,Fast Food,466,0.797
+477,Dessert,Mexican,103,0.921
+478,Beverage,Italian,125,0.462
+479,Side,Biryani,352,0.607
+480,Dessert,Italian,88,0.201
+481,Main,Italian,398,0.652
+482,Main,Mexican,465,0.798
+483,Beverage,Desserts,284,0.15
+484,Main,South Indian,399,0.396
+485,Beverage,Fast Food,245,0.292
+486,Main,North Indian,368,0.953
+487,Main,Desserts,346,0.481
+488,Dessert,North Indian,480,0.103
+489,Side,Desserts,159,0.482
+490,Dessert,Italian,240,0.56
+491,Dessert,South Indian,432,0.518
+492,Main,North Indian,493,0.033
+493,Dessert,South Indian,485,0.322
+494,Side,Fast Food,169,0.689
+495,Side,Fast Food,185,0.167
+496,Main,Desserts,396,0.706
+497,Side,North Indian,341,0.617
+498,Beverage,Desserts,120,0.709
+499,Dessert,Desserts,257,0.625
+500,Dessert,Biryani,190,0.815
+501,Beverage,Chinese,163,0.553
+502,Side,South Indian,101,0.452
+503,Beverage,Fast Food,376,0.164
+504,Side,Chinese,91,0.247
+505,Main,North Indian,380,0.616
+506,Beverage,Fast Food,317,0.337
+507,Dessert,Mexican,198,0.434
+508,Dessert,Chinese,379,0.555
+509,Side,Chinese,229,0.332
+510,Dessert,North Indian,138,0.65
+511,Side,Chinese,114,0.221
+512,Side,Fast Food,286,0.258
+513,Dessert,North Indian,429,0.961
+514,Side,Mexican,103,0.425
+515,Dessert,Italian,443,0.768
+516,Dessert,Desserts,129,0.867
+517,Dessert,North Indian,499,0.029
+518,Side,Desserts,307,0.873
+519,Side,Italian,341,0.655
+520,Beverage,Chinese,265,0.912
+521,Dessert,Chinese,316,0.466
+522,Main,Fast Food,304,0.132
+523,Dessert,Italian,319,0.602
+524,Side,Italian,93,0.971
+525,Beverage,Mexican,404,0.069
+526,Main,Biryani,395,0.405
+527,Side,Desserts,310,0.359
+528,Side,Fast Food,405,0.652
+529,Main,North Indian,107,0.258
+530,Main,Mexican,243,0.97
+531,Beverage,Fast Food,474,0.884
+532,Side,Biryani,159,0.52
+533,Side,Italian,429,0.146
+534,Main,Italian,343,0.617
+535,Main,North Indian,143,0.359
+536,Dessert,North Indian,186,0.736
+537,Main,Italian,244,0.782
+538,Dessert,Italian,391,0.585
+539,Beverage,Biryani,187,0.54
+540,Dessert,South Indian,413,0.057
+541,Beverage,Mexican,99,0.052
+542,Main,Fast Food,114,0.452
+543,Main,Chinese,404,0.103
+544,Beverage,Biryani,91,0.148
+545,Main,South Indian,295,0.686
+546,Side,South Indian,296,0.639
+547,Main,Fast Food,302,0.254
+548,Beverage,South Indian,486,0.667
+549,Dessert,Fast Food,463,0.133
+550,Dessert,Desserts,313,0.733
+551,Dessert,South Indian,420,0.094
+552,Dessert,Mexican,431,0.235
+553,Beverage,Biryani,254,0.693
+554,Beverage,Fast Food,297,0.374
+555,Side,South Indian,224,0.831
+556,Beverage,Desserts,448,0.03
+557,Dessert,North Indian,381,0.919
+558,Main,Chinese,366,0.659
+559,Main,Desserts,148,0.577
+560,Side,Italian,271,0.048
+561,Main,North Indian,248,0.993
+562,Main,North Indian,324,0.567
+563,Main,Chinese,403,0.651
+564,Side,Biryani,211,0.668
+565,Side,South Indian,161,0.878
+566,Beverage,Chinese,444,0.818
+567,Dessert,Biryani,389,0.649
+568,Main,Fast Food,144,0.366
+569,Beverage,Fast Food,484,0.38
+570,Main,North Indian,496,0.238
+571,Main,Chinese,181,0.073
+572,Beverage,Desserts,189,0.643
+573,Side,Biryani,344,0.38
+574,Side,Desserts,383,0.847
+575,Dessert,Mexican,300,0.341
+576,Dessert,Mexican,383,0.58
+577,Dessert,Italian,350,0.394
+578,Beverage,Biryani,381,0.718
+579,Beverage,Chinese,100,0.196
+580,Beverage,Desserts,382,0.071
+581,Beverage,North Indian,371,0.927
+582,Beverage,Italian,356,0.479
+583,Beverage,South Indian,413,0.486
+584,Dessert,Mexican,131,0.67
+585,Main,Fast Food,235,0.539
+586,Dessert,South Indian,499,0.718
+587,Side,North Indian,156,0.414
+588,Main,Biryani,342,0.681
+589,Side,Fast Food,476,0.185
+590,Beverage,Desserts,320,0.567
+591,Side,Desserts,115,0.425
+592,Side,Fast Food,389,0.55
+593,Dessert,Mexican,441,0.112
+594,Main,Fast Food,485,0.819
+595,Side,Italian,472,0.794
+596,Beverage,South Indian,457,0.361
+597,Side,Desserts,231,0.353
+598,Side,Chinese,372,0.302
+599,Dessert,Chinese,179,0.424
+600,Side,North Indian,225,0.767
+601,Side,North Indian,321,0.153
+602,Main,Chinese,187,0.863
+603,Beverage,Mexican,229,0.024
+604,Beverage,Chinese,239,0.638
+605,Main,Biryani,156,0.594
+606,Side,North Indian,337,0.275
+607,Beverage,Mexican,225,0.404
+608,Side,Mexican,246,0.725
+609,Beverage,Fast Food,359,0.128
+610,Beverage,Italian,297,0.337
+611,Dessert,Fast Food,188,0.079
+612,Dessert,Mexican,432,0.596
+613,Main,Desserts,432,0.227
+614,Main,Fast Food,275,0.442
+615,Dessert,South Indian,84,0.07
+616,Dessert,Mexican,343,0.88
+617,Side,Chinese,379,0.324
+618,Beverage,Biryani,405,0.052
+619,Dessert,South Indian,181,0.558
+620,Side,Fast Food,365,0.334
+621,Side,Italian,115,0.962
+622,Main,Fast Food,382,0.201
+623,Dessert,South Indian,237,0.45
+624,Dessert,Italian,224,0.301
+625,Dessert,Italian,82,0.927
+626,Main,Fast Food,427,0.974
+627,Side,Mexican,439,0.769
+628,Main,North Indian,365,0.521
+629,Side,Biryani,310,0.865
+630,Main,Desserts,117,0.159
+631,Main,Biryani,371,0.303
+632,Side,Mexican,145,0.381
+633,Side,Chinese,328,0.554
+634,Beverage,Chinese,259,0.28
+635,Side,Italian,390,0.162
+636,Side,Chinese,222,0.992
+637,Main,Italian,91,0.931
+638,Side,Biryani,161,0.628
+639,Side,Desserts,237,0.721
+640,Beverage,Desserts,86,0.305
+641,Main,Fast Food,484,0.023
+642,Beverage,South Indian,498,0.346
+643,Dessert,South Indian,335,0.933
+644,Side,North Indian,332,0.862
+645,Dessert,Fast Food,349,0.139
+646,Dessert,Biryani,317,0.175
+647,Beverage,Chinese,469,0.146
+648,Main,South Indian,471,0.478
+649,Dessert,North Indian,158,0.963
+650,Dessert,Italian,367,0.122
+651,Dessert,Mexican,110,0.506
+652,Side,Mexican,395,0.851
+653,Dessert,Mexican,122,0.62
+654,Dessert,Fast Food,366,0.061
+655,Beverage,South Indian,345,0.212
+656,Side,Chinese,257,0.058
+657,Dessert,Fast Food,162,0.171
+658,Main,North Indian,235,0.303
+659,Beverage,Fast Food,159,0.692
+660,Main,Italian,339,0.997
+661,Main,Mexican,438,0.221
+662,Main,Italian,499,0.527
+663,Beverage,South Indian,142,0.792
+664,Beverage,Biryani,335,0.195
+665,Beverage,Chinese,171,0.482
+666,Beverage,Mexican,165,0.964
+667,Beverage,South Indian,141,0.481
+668,Side,Biryani,158,0.582
+669,Beverage,South Indian,455,0.535
+670,Main,Mexican,292,0.834
+671,Main,Mexican,260,0.802
+672,Main,Desserts,243,0.371
+673,Main,Italian,474,0.454
+674,Dessert,Desserts,262,0.149
+675,Side,Italian,113,0.325
+676,Dessert,South Indian,311,0.811
+677,Main,Italian,492,0.459
+678,Main,South Indian,476,0.133
+679,Dessert,North Indian,199,0.315
+680,Main,South Indian,139,0.076
+681,Main,South Indian,321,0.038
+682,Dessert,Desserts,356,0.825
+683,Beverage,South Indian,343,0.895
+684,Dessert,North Indian,158,0.889
+685,Beverage,Desserts,252,0.15
+686,Dessert,Italian,166,0.68
+687,Main,Desserts,166,0.716
+688,Main,Chinese,487,0.105
+689,Main,Mexican,227,0.738
+690,Side,Fast Food,445,0.992
+691,Dessert,Fast Food,290,0.661
+692,Dessert,Chinese,340,0.55
+693,Side,Desserts,87,0.265
+694,Side,Fast Food,447,0.968
+695,Beverage,Desserts,335,0.228
+696,Main,South Indian,128,0.255
+697,Dessert,Biryani,184,0.644
+698,Side,Fast Food,269,0.896
+699,Side,Mexican,243,0.293
+700,Dessert,South Indian,453,0.486
+701,Dessert,Fast Food,479,0.812
+702,Dessert,South Indian,90,0.044
+703,Main,Desserts,481,0.225
+704,Main,Desserts,394,0.55
+705,Side,North Indian,193,0.943
+706,Side,Italian,292,0.676
+707,Beverage,Biryani,192,0.646
+708,Beverage,South Indian,111,0.317
+709,Beverage,North Indian,347,0.919
+710,Side,Mexican,476,0.221
+711,Side,Desserts,381,0.728
+712,Beverage,Fast Food,315,0.054
+713,Dessert,Biryani,229,0.985
+714,Side,Italian,364,0.728
+715,Side,Mexican,292,0.726
+716,Beverage,South Indian,174,0.488
+717,Beverage,Desserts,123,0.733
+718,Beverage,Mexican,268,0.743
+719,Beverage,Fast Food,197,0.565
+720,Main,Biryani,374,0.577
+721,Main,Desserts,308,0.16
+722,Side,South Indian,223,0.812
+723,Dessert,Mexican,82,0.992
+724,Dessert,Chinese,303,0.88
+725,Side,Chinese,89,0.742
+726,Side,Fast Food,298,0.188
+727,Main,Desserts,92,0.539
+728,Dessert,Biryani,313,0.761
+729,Side,Italian,288,0.011
+730,Main,South Indian,456,0.678
+731,Dessert,Chinese,302,0.306
+732,Dessert,Chinese,180,0.125
+733,Beverage,Mexican,211,0.722
+734,Dessert,Biryani,306,0.138
+735,Side,Mexican,389,0.696
+736,Main,South Indian,117,0.167
+737,Dessert,North Indian,99,0.402
+738,Beverage,Italian,300,0.642
+739,Dessert,Mexican,415,0.225
+740,Dessert,Italian,455,0.603
+741,Side,Biryani,161,0.602
+742,Dessert,Italian,482,0.498
+743,Side,Chinese,485,0.695
+744,Dessert,Biryani,393,0.708
+745,Beverage,Italian,271,0.52
+746,Main,Italian,429,0.328
+747,Beverage,North Indian,225,0.371
+748,Main,Chinese,330,0.767
+749,Main,Italian,197,0.643
+750,Main,Biryani,339,0.496
+751,Beverage,Chinese,478,0.41
+752,Side,Italian,154,0.74
+753,Side,Desserts,404,0.184
+754,Main,South Indian,129,0.165
+755,Beverage,North Indian,429,0.832
+756,Main,Biryani,416,0.93
+757,Beverage,Mexican,482,0.259
+758,Side,South Indian,148,0.842
+759,Main,Italian,128,0.435
+760,Dessert,Mexican,435,0.133
+761,Dessert,Biryani,310,0.904
+762,Beverage,North Indian,359,0.73
+763,Side,North Indian,261,0.225
+764,Dessert,Italian,136,0.751
+765,Dessert,North Indian,115,0.013
+766,Dessert,Italian,185,0.282
+767,Dessert,Fast Food,242,0.276
+768,Side,Desserts,473,0.272
+769,Side,Fast Food,185,0.845
+770,Side,Italian,408,0.488
+771,Dessert,Chinese,163,0.62
+772,Beverage,North Indian,100,0.532
+773,Main,Chinese,86,0.086
+774,Beverage,South Indian,239,0.664
+775,Dessert,Desserts,222,0.882
+776,Main,South Indian,233,0.419
+777,Dessert,Biryani,392,0.494
+778,Main,South Indian,148,0.654
+779,Side,Mexican,384,0.464
+780,Main,Mexican,463,0.967
+781,Main,North Indian,240,0.151
+782,Dessert,Fast Food,406,0.684
+783,Main,North Indian,231,0.115
+784,Side,Italian,122,0.068
+785,Side,North Indian,96,0.613
+786,Side,Biryani,177,0.485
+787,Main,Mexican,81,0.664
+788,Main,South Indian,409,0.462
+789,Dessert,Chinese,204,0.749
+790,Dessert,Desserts,373,0.806
+791,Side,Chinese,271,0.794
+792,Main,Desserts,111,0.259
+793,Dessert,South Indian,462,0.758
+794,Dessert,Biryani,222,0.205
+795,Main,Fast Food,293,0.162
+796,Side,Chinese,460,0.451
+797,Side,Italian,105,0.558
+798,Side,North Indian,327,0.464
+799,Dessert,Italian,176,0.391
+800,Beverage,Biryani,246,0.657
+801,Main,Chinese,257,0.093
+802,Main,Chinese,346,0.204
+803,Side,Desserts,487,0.357
+804,Main,Italian,164,0.312
+805,Main,Fast Food,478,0.915
+806,Dessert,South Indian,121,0.448
+807,Side,Italian,465,0.317
+808,Beverage,Mexican,338,0.897
+809,Beverage,Desserts,496,0.598
+810,Beverage,Desserts,87,0.894
+811,Dessert,Desserts,186,0.313
+812,Side,Biryani,445,0.083
+813,Dessert,North Indian,91,0.74
+814,Beverage,Desserts,208,0.418
+815,Beverage,Mexican,100,0.725
+816,Side,Italian,491,0.882
+817,Beverage,Chinese,326,0.13
+818,Main,North Indian,210,0.527
+819,Main,Italian,497,0.21
+820,Side,Mexican,306,0.187
+821,Main,North Indian,451,0.918
+822,Side,Chinese,139,0.314
+823,Beverage,South Indian,443,0.459
+824,Main,Desserts,305,0.819
+825,Dessert,Italian,365,0.174
+826,Main,Italian,327,0.087
+827,Main,Mexican,242,0.142
+828,Main,Chinese,417,0.749
+829,Main,Fast Food,255,0.577
+830,Main,Mexican,187,0.471
+831,Beverage,Chinese,498,0.031
+832,Main,Desserts,497,0.325
+833,Dessert,Desserts,235,0.682
+834,Side,North Indian,227,0.227
+835,Dessert,Fast Food,422,0.077
+836,Beverage,Italian,488,0.216
+837,Beverage,Fast Food,100,0.033
+838,Main,Mexican,381,0.759
+839,Dessert,Italian,480,0.766
+840,Beverage,Italian,412,0.899
+841,Beverage,North Indian,213,0.671
+842,Beverage,Chinese,170,0.39
+843,Side,Biryani,221,0.865
+844,Dessert,Biryani,114,0.413
+845,Beverage,Biryani,163,0.018
+846,Dessert,Desserts,349,0.918
+847,Beverage,Biryani,162,0.973
+848,Beverage,South Indian,354,0.805
+849,Dessert,Mexican,406,0.621
+850,Main,Chinese,203,0.829
+851,Dessert,Chinese,477,0.218
+852,Main,Mexican,243,0.097
+853,Side,North Indian,399,0.567
+854,Dessert,North Indian,221,0.598
+855,Beverage,North Indian,413,0.743
+856,Dessert,Chinese,147,0.877
+857,Side,North Indian,204,0.593
+858,Main,Desserts,206,0.626
+859,Dessert,Mexican,141,0.795
+860,Side,Italian,114,0.268
+861,Side,South Indian,334,0.659
+862,Dessert,Italian,436,0.599
+863,Main,Mexican,280,0.91
+864,Dessert,Chinese,295,0.956
+865,Dessert,Mexican,422,0.43
+866,Dessert,Biryani,155,0.464
+867,Beverage,North Indian,226,0.893
+868,Main,Biryani,311,0.948
+869,Side,Italian,236,0.64
+870,Beverage,Fast Food,427,0.104
+871,Side,Italian,146,0.652
+872,Side,Desserts,241,0.473
+873,Main,North Indian,151,0.634
+874,Side,Biryani,232,0.003
+875,Main,Italian,341,0.046
+876,Dessert,Chinese,459,0.47
+877,Main,Mexican,188,0.482
+878,Dessert,Biryani,370,0.447
+879,Dessert,Desserts,256,0.517
+880,Side,North Indian,381,0.049
+881,Dessert,Chinese,483,0.108
+882,Side,Fast Food,420,0.439
+883,Dessert,Biryani,185,0.293
+884,Side,North Indian,344,0.817
+885,Main,North Indian,96,0.114
+886,Beverage,Chinese,262,0.874
+887,Main,Desserts,346,0.045
+888,Beverage,Mexican,206,0.275
+889,Main,Desserts,187,0.73
+890,Dessert,Desserts,188,0.608
+891,Dessert,North Indian,380,0.718
+892,Dessert,South Indian,87,0.863
+893,Side,Fast Food,237,0.258
+894,Beverage,North Indian,254,0.872
+895,Side,South Indian,403,0.384
+896,Beverage,Italian,161,0.092
+897,Beverage,Italian,163,0.9
+898,Dessert,South Indian,322,0.355
+899,Beverage,South Indian,364,0.679
+900,Side,Chinese,410,0.599
+901,Side,South Indian,130,0.913
+902,Main,Fast Food,107,0.172
+903,Side,Chinese,196,0.902
+904,Side,Chinese,479,0.991
+905,Side,North Indian,347,0.295
+906,Main,Fast Food,380,0.399
+907,Main,Mexican,141,0.559
+908,Beverage,North Indian,358,0.817
+909,Side,Italian,356,0.692
+910,Side,Italian,178,0.078
+911,Main,Mexican,201,0.59
+912,Dessert,South Indian,367,0.822
+913,Dessert,Italian,414,0.759
+914,Beverage,Desserts,154,0.582
+915,Side,Chinese,392,0.027
+916,Dessert,North Indian,487,0.375
+917,Dessert,Italian,86,0.143
+918,Dessert,North Indian,272,0.947
+919,Beverage,Mexican,281,0.646
+920,Dessert,Chinese,205,0.596
+921,Main,Biryani,143,0.606
+922,Side,Desserts,195,0.58
+923,Side,North Indian,110,0.688
+924,Main,South Indian,404,0.228
+925,Dessert,Chinese,146,0.964
+926,Dessert,South Indian,234,0.209
+927,Beverage,Desserts,313,0.395
+928,Side,Chinese,204,0.459
+929,Side,South Indian,201,0.116
+930,Side,Italian,436,0.474
+931,Side,Italian,353,0.827
+932,Main,Mexican,156,0.607
+933,Side,Italian,480,0.386
+934,Dessert,Biryani,147,0.98
+935,Main,North Indian,476,0.542
+936,Side,Mexican,458,0.839
+937,Beverage,South Indian,433,0.259
+938,Beverage,South Indian,420,0.342
+939,Dessert,Mexican,379,0.831
+940,Dessert,Chinese,464,0.58
+941,Dessert,Mexican,476,0.626
+942,Beverage,Italian,352,0.735
+943,Side,Desserts,293,0.569
+944,Side,Chinese,244,0.731
+945,Dessert,Italian,84,0.476
+946,Dessert,Biryani,226,0.132
+947,Beverage,Mexican,433,0.722
+948,Main,Fast Food,219,0.038
+949,Side,Chinese,84,0.794
+950,Dessert,North Indian,125,0.034
+951,Side,North Indian,450,0.463
+952,Dessert,Italian,315,0.755
+953,Side,Fast Food,262,0.375
+954,Side,Chinese,496,0.563
+955,Beverage,Fast Food,490,0.511
+956,Main,Chinese,321,0.726
+957,Main,Biryani,298,0.408
+958,Beverage,Fast Food,318,0.574
+959,Main,Chinese,127,0.996
+960,Dessert,Italian,416,0.64
+961,Main,Desserts,407,0.062
+962,Side,Chinese,404,0.51
+963,Side,Mexican,366,0.734
+964,Side,Desserts,101,0.688
+965,Beverage,Chinese,133,0.527
+966,Dessert,Biryani,356,0.359
+967,Side,North Indian,231,0.733
+968,Side,North Indian,301,0.009
+969,Beverage,South Indian,343,0.995
+970,Dessert,Fast Food,109,0.014
+971,Main,Italian,104,0.633
+972,Beverage,Mexican,220,0.753
+973,Main,Italian,207,0.809
+974,Main,Italian,114,0.614
+975,Dessert,Fast Food,344,0.723
+976,Side,Desserts,339,0.407
+977,Side,Chinese,434,0.549
+978,Side,Italian,252,0.698
+979,Main,Mexican,162,0.523
+980,Dessert,South Indian,224,0.501
+981,Side,Italian,223,0.478
+982,Side,South Indian,92,0.667
+983,Beverage,Italian,369,0.281
+984,Dessert,Fast Food,199,0.405
+985,Beverage,Biryani,300,0.583
+986,Beverage,North Indian,480,0.64
+987,Main,Mexican,100,0.215
+988,Beverage,North Indian,360,0.123
+989,Main,Fast Food,102,0.867
+990,Side,South Indian,133,0.072
+991,Dessert,South Indian,93,0.463
+992,Side,Italian,132,0.804
+993,Side,Biryani,270,0.12
+994,Beverage,Fast Food,343,0.271
+995,Beverage,Fast Food,369,0.134
+996,Side,Fast Food,154,0.272
+997,Main,Fast Food,320,0.511
+998,Side,South Indian,175,0.593
+999,Main,Fast Food,167,0.839
+1000,Main,Biryani,404,0.94
+1001,Dessert,Mexican,235,0.102
+1002,Main,Chinese,226,0.565
+1003,Side,Italian,179,0.907
+1004,Beverage,Mexican,162,0.91
+1005,Dessert,Desserts,258,0.089
+1006,Side,Fast Food,297,0.565
+1007,Dessert,Chinese,296,0.704
+1008,Side,Fast Food,102,0.254
+1009,Beverage,Mexican,180,0.966
+1010,Dessert,Chinese,352,0.676
+1011,Main,Biryani,280,0.105
+1012,Beverage,Chinese,219,0.999
+1013,Main,Mexican,383,0.385
+1014,Dessert,North Indian,434,0.458
+1015,Side,Desserts,306,0.37
+1016,Dessert,Fast Food,92,0.417
+1017,Main,Italian,110,0.72
+1018,Main,North Indian,245,0.472
+1019,Dessert,Biryani,179,0.678
+1020,Main,Mexican,241,0.395
+1021,Dessert,Fast Food,371,0.739
+1022,Dessert,Biryani,228,0.682
+1023,Side,Biryani,144,0.89
+1024,Dessert,Chinese,306,0.667
+1025,Main,Biryani,133,0.516
+1026,Dessert,Fast Food,132,0.688
+1027,Main,Mexican,181,0.337
+1028,Side,North Indian,435,0.949
+1029,Beverage,North Indian,466,0.404
+1030,Main,Italian,261,0.267
+1031,Main,Chinese,488,0.963
+1032,Dessert,South Indian,309,0.762
+1033,Beverage,Italian,351,0.773
+1034,Dessert,Italian,265,0.857
+1035,Side,Mexican,249,0.77
+1036,Side,North Indian,241,0.182
+1037,Beverage,Desserts,303,0.293
+1038,Main,Fast Food,86,0.348
+1039,Side,Italian,95,0.568
+1040,Main,Italian,214,0.879
+1041,Beverage,North Indian,239,0.899
+1042,Main,Fast Food,296,0.291
+1043,Main,Biryani,138,0.303
+1044,Beverage,Mexican,236,0.247
+1045,Dessert,Mexican,158,0.06
+1046,Dessert,South Indian,83,0.958
+1047,Main,Fast Food,212,0.531
+1048,Dessert,South Indian,410,0.963
+1049,Dessert,Biryani,312,0.205
+1050,Side,Italian,278,0.141
+1051,Side,North Indian,473,0.315
+1052,Beverage,Chinese,260,0.527
+1053,Dessert,Fast Food,430,0.674
+1054,Beverage,North Indian,128,0.947
+1055,Side,Desserts,267,0.539
+1056,Beverage,North Indian,253,0.062
+1057,Main,South Indian,84,0.497
+1058,Main,Chinese,327,0.134
+1059,Side,Biryani,490,0.761
+1060,Dessert,Mexican,201,0.68
+1061,Main,Biryani,373,0.929
+1062,Side,South Indian,157,0.547
+1063,Main,Fast Food,301,0.561
+1064,Side,Mexican,87,0.209
+1065,Beverage,Italian,240,0.137
+1066,Beverage,Mexican,129,0.854
+1067,Dessert,Italian,149,0.109
+1068,Dessert,Chinese,331,0.995
+1069,Dessert,Chinese,169,0.523
+1070,Dessert,Chinese,436,0.437
+1071,Beverage,Fast Food,390,0.214
+1072,Side,South Indian,469,0.19
+1073,Beverage,Mexican,138,0.355
+1074,Main,Chinese,378,0.521
+1075,Side,South Indian,326,0.393
+1076,Side,Desserts,431,0.31
+1077,Side,North Indian,118,0.781
+1078,Dessert,Desserts,321,0.772
+1079,Side,Italian,216,0.835
+1080,Dessert,Mexican,235,0.229
+1081,Beverage,Mexican,295,0.808
+1082,Dessert,South Indian,134,0.729
+1083,Beverage,Biryani,180,0.246
+1084,Main,Chinese,443,0.662
+1085,Side,Italian,344,0.154
+1086,Beverage,Chinese,113,0.993
+1087,Dessert,North Indian,172,0.482
+1088,Beverage,Italian,483,0.754
+1089,Beverage,Chinese,192,0.444
+1090,Side,Biryani,96,0.788
+1091,Dessert,Mexican,260,0.359
+1092,Dessert,North Indian,193,0.902
+1093,Side,Mexican,483,0.102
+1094,Side,Chinese,282,0.752
+1095,Main,South Indian,272,0.175
+1096,Side,Desserts,316,0.225
+1097,Dessert,Mexican,335,0.437
+1098,Beverage,Mexican,178,0.326
+1099,Beverage,Chinese,188,0.353
+1100,Beverage,Fast Food,406,0.846
+1101,Main,Mexican,211,0.823
+1102,Dessert,Fast Food,321,0.205
+1103,Main,Desserts,120,0.296
+1104,Dessert,Fast Food,125,0.207
+1105,Main,Chinese,403,0.295
+1106,Beverage,Mexican,464,0.409
+1107,Dessert,Chinese,119,0.048
+1108,Dessert,South Indian,103,0.353
+1109,Dessert,Chinese,369,0.876
+1110,Beverage,Mexican,327,0.29
+1111,Main,Mexican,430,0.128
+1112,Side,North Indian,392,0.59
+1113,Dessert,Biryani,405,0.055
+1114,Side,Desserts,470,0.204
+1115,Main,Mexican,291,0.23
+1116,Beverage,Biryani,382,0.191
+1117,Dessert,Biryani,499,0.742
+1118,Main,Mexican,422,0.61
+1119,Side,Biryani,436,0.713
+1120,Beverage,Chinese,285,0.125
+1121,Dessert,Chinese,126,0.807
+1122,Beverage,Desserts,101,0.393
+1123,Main,Desserts,320,0.381
+1124,Beverage,Fast Food,281,0.021
+1125,Side,Fast Food,333,0.584
+1126,Beverage,Desserts,89,0.482
+1127,Main,Italian,127,0.297
+1128,Main,Chinese,484,0.56
+1129,Main,North Indian,270,0.509
+1130,Dessert,North Indian,462,0.828
+1131,Dessert,Fast Food,175,0.098
+1132,Side,North Indian,486,0.125
+1133,Main,Biryani,392,0.274
+1134,Beverage,North Indian,152,0.345
+1135,Side,Italian,387,0.157
+1136,Main,Fast Food,128,0.727
+1137,Beverage,Mexican,262,0.549
+1138,Main,Chinese,350,0.507
+1139,Dessert,Desserts,481,0.016
+1140,Beverage,Italian,498,0.011
+1141,Side,North Indian,349,0.843
+1142,Beverage,Italian,295,0.705
+1143,Beverage,Biryani,456,0.534
+1144,Dessert,Chinese,272,0.309
+1145,Dessert,Biryani,92,0.962
+1146,Side,Chinese,226,0.397
+1147,Beverage,Chinese,168,0.157
+1148,Dessert,Italian,230,0.317
+1149,Side,Chinese,392,0.797
+1150,Beverage,Biryani,454,0.572
+1151,Dessert,Fast Food,162,0.628
+1152,Dessert,Desserts,407,0.052
+1153,Main,Italian,205,0.391
+1154,Main,Chinese,219,0.621
+1155,Main,Mexican,136,0.878
+1156,Main,Biryani,455,0.784
+1157,Side,South Indian,447,0.333
+1158,Side,Mexican,458,0.057
+1159,Beverage,Fast Food,368,0.642
+1160,Side,Fast Food,158,0.116
+1161,Beverage,Chinese,207,0.751
+1162,Dessert,Italian,108,0.325
+1163,Beverage,South Indian,440,0.98
+1164,Side,Biryani,236,0.977
+1165,Side,Biryani,137,0.113
+1166,Side,North Indian,161,0.705
+1167,Main,North Indian,298,0.52
+1168,Beverage,Chinese,466,0.205
+1169,Main,Chinese,287,0.631
+1170,Dessert,South Indian,245,0.969
+1171,Beverage,Fast Food,374,0.172
+1172,Beverage,Biryani,99,0.297
+1173,Side,Italian,187,0.458
+1174,Beverage,Fast Food,401,0.267
+1175,Side,Biryani,402,0.373
+1176,Beverage,South Indian,152,0.707
+1177,Dessert,Biryani,312,0.526
+1178,Beverage,Italian,337,0.866
+1179,Main,Chinese,233,0.449
+1180,Main,Fast Food,394,0.737
+1181,Dessert,Mexican,458,0.772
+1182,Dessert,South Indian,493,0.68
+1183,Dessert,North Indian,448,0.386
+1184,Beverage,North Indian,216,0.45
+1185,Main,South Indian,499,0.726
+1186,Side,South Indian,495,0.672
+1187,Dessert,Biryani,224,0.498
+1188,Beverage,Biryani,257,0.093
+1189,Beverage,Mexican,206,0.807
+1190,Beverage,Fast Food,211,0.434
+1191,Main,Chinese,489,0.996
+1192,Dessert,North Indian,122,0.638
+1193,Side,South Indian,291,0.204
+1194,Beverage,North Indian,324,0.877
+1195,Dessert,Italian,126,0.03
+1196,Main,North Indian,445,0.271
+1197,Dessert,South Indian,375,0.355
+1198,Side,Chinese,397,0.607
+1199,Beverage,Desserts,417,0.372
+1200,Beverage,South Indian,417,0.805
+1201,Beverage,Italian,398,0.544
+1202,Side,Chinese,437,0.743
+1203,Dessert,Chinese,317,0.291
+1204,Side,South Indian,288,0.921
+1205,Side,Chinese,424,0.334
+1206,Dessert,Italian,432,0.895
+1207,Main,South Indian,135,0.787
+1208,Side,Mexican,137,0.248
+1209,Dessert,Biryani,247,0.443
+1210,Dessert,Chinese,116,0.784
+1211,Side,South Indian,142,0.292
+1212,Beverage,South Indian,264,0.201
+1213,Side,Desserts,214,0.056
+1214,Side,Desserts,403,0.21
+1215,Main,Fast Food,82,0.41
+1216,Side,North Indian,464,0.924
+1217,Main,Desserts,492,0.07
+1218,Side,Italian,100,0.747
+1219,Beverage,Mexican,382,0.685
+1220,Beverage,Italian,148,0.008
+1221,Dessert,Italian,362,0.515
+1222,Beverage,North Indian,356,0.743
+1223,Side,Italian,423,0.789
+1224,Beverage,Biryani,111,0.809
+1225,Main,Italian,189,0.354
+1226,Side,South Indian,374,0.232
+1227,Main,Mexican,396,0.393
+1228,Beverage,Mexican,114,0.349
+1229,Main,Biryani,340,0.677
+1230,Main,Italian,493,0.439
+1231,Side,North Indian,364,0.459
+1232,Beverage,Mexican,239,0.694
+1233,Beverage,Desserts,486,0.43
+1234,Beverage,Desserts,164,0.719
+1235,Side,Italian,97,0.297
+1236,Side,North Indian,493,0.019
+1237,Beverage,Desserts,201,0.354
+1238,Dessert,Chinese,499,0.118
+1239,Side,Italian,90,0.245
+1240,Beverage,Fast Food,325,0.268
+1241,Side,Fast Food,461,0.96
+1242,Dessert,Chinese,216,0.416
+1243,Side,North Indian,98,0.679
+1244,Dessert,Fast Food,492,0.5
+1245,Beverage,Mexican,325,0.575
+1246,Main,Desserts,318,0.115
+1247,Main,Mexican,399,0.933
+1248,Beverage,Desserts,423,0.692
+1249,Beverage,Mexican,404,0.765
+1250,Beverage,Fast Food,393,0.508
+1251,Main,North Indian,320,0.611
+1252,Beverage,North Indian,330,0.474
+1253,Beverage,Mexican,196,0.222
+1254,Side,Italian,223,0.01
+1255,Dessert,North Indian,199,0.753
+1256,Main,North Indian,165,0.843
+1257,Beverage,Italian,197,0.792
+1258,Side,Mexican,418,0.821
+1259,Main,Mexican,350,0.466
+1260,Main,Biryani,109,0.648
+1261,Side,Chinese,463,0.203
+1262,Dessert,Desserts,101,0.479
+1263,Beverage,North Indian,439,0.968
+1264,Dessert,Italian,392,0.982
+1265,Side,South Indian,412,0.804
+1266,Beverage,Italian,300,0.559
+1267,Main,Chinese,418,0.07
+1268,Side,Desserts,119,0.069
+1269,Side,Italian,139,0.723
+1270,Side,Fast Food,186,0.929
+1271,Side,Chinese,465,0.662
+1272,Main,North Indian,427,0.632
+1273,Side,Mexican,286,0.049
+1274,Dessert,Desserts,280,0.584
+1275,Main,Desserts,397,0.803
+1276,Side,Italian,288,0.015
+1277,Beverage,Desserts,123,0.742
+1278,Beverage,Italian,344,0.347
+1279,Side,Mexican,480,0.258
+1280,Beverage,Chinese,356,0.654
+1281,Dessert,South Indian,324,0.632
+1282,Side,Italian,249,0.415
+1283,Beverage,Biryani,95,0.202
+1284,Beverage,North Indian,119,0.6
+1285,Side,Biryani,301,0.908
+1286,Dessert,Chinese,286,0.558
+1287,Side,South Indian,257,0.383
+1288,Side,Fast Food,225,0.958
+1289,Main,Desserts,141,0.692
+1290,Beverage,Chinese,245,0.748
+1291,Main,North Indian,252,0.826
+1292,Main,South Indian,189,0.219
+1293,Dessert,Fast Food,357,0.063
+1294,Main,Fast Food,286,0.778
+1295,Beverage,Fast Food,405,0.787
+1296,Side,Mexican,419,0.368
+1297,Dessert,Desserts,336,0.464
+1298,Side,Biryani,460,0.879
+1299,Beverage,Fast Food,84,0.63
+1300,Side,South Indian,255,0.323
+1301,Dessert,Biryani,266,0.514
+1302,Beverage,Mexican,183,0.667
+1303,Side,South Indian,343,0.249
+1304,Side,Mexican,335,0.967
+1305,Beverage,Italian,219,0.327
+1306,Beverage,Chinese,140,0.858
+1307,Main,Chinese,242,0.571
+1308,Dessert,Mexican,348,0.13
+1309,Dessert,Chinese,266,0.849
+1310,Side,Chinese,493,0.313
+1311,Dessert,Mexican,370,0.016
+1312,Beverage,Biryani,487,0.624
+1313,Dessert,Italian,495,0.133
+1314,Dessert,Chinese,434,0.938
+1315,Main,Mexican,204,0.587
+1316,Main,Italian,140,0.638
+1317,Beverage,Chinese,153,0.138
+1318,Main,Italian,127,0.597
+1319,Dessert,Chinese,189,0.371
+1320,Dessert,Mexican,270,0.212
+1321,Beverage,Mexican,347,0.494
+1322,Side,North Indian,249,0.715
+1323,Main,Biryani,282,0.949
+1324,Main,South Indian,234,0.678
+1325,Side,Desserts,154,0.167
+1326,Main,Fast Food,138,0.697
+1327,Main,Biryani,485,0.156
+1328,Dessert,Fast Food,339,0.414
+1329,Dessert,Italian,485,0.455
+1330,Beverage,North Indian,172,0.949
+1331,Side,Italian,191,0.025
+1332,Beverage,Chinese,286,0.838
+1333,Side,Italian,301,0.91
+1334,Dessert,Desserts,169,0.402
+1335,Main,South Indian,372,0.834
+1336,Side,Italian,105,0.741
+1337,Dessert,Desserts,378,0.052
+1338,Dessert,Mexican,375,0.231
+1339,Main,Desserts,419,0.881
+1340,Dessert,Biryani,397,0.597
+1341,Dessert,Mexican,318,0.683
+1342,Beverage,Mexican,294,0.287
+1343,Beverage,North Indian,498,0.201
+1344,Main,South Indian,318,0.603
+1345,Main,Desserts,286,0.847
+1346,Side,Biryani,355,0.348
+1347,Main,Fast Food,347,0.817
+1348,Dessert,South Indian,429,0.306
+1349,Side,Chinese,177,0.071
+1350,Dessert,South Indian,369,0.475
+1351,Side,Biryani,295,0.101
+1352,Dessert,Fast Food,163,0.973
+1353,Side,North Indian,375,0.114
+1354,Dessert,Desserts,486,0.798
+1355,Side,Desserts,471,0.22
+1356,Dessert,Italian,217,0.256
+1357,Main,Italian,204,0.302
+1358,Dessert,Mexican,361,0.809
+1359,Beverage,South Indian,245,0.865
+1360,Beverage,Desserts,357,0.485
+1361,Beverage,Chinese,381,0.804
+1362,Main,Desserts,345,0.506
+1363,Side,Desserts,434,0.003
+1364,Dessert,Biryani,422,0.082
+1365,Beverage,Fast Food,392,0.715
+1366,Main,Desserts,305,0.458
+1367,Main,North Indian,255,0.547
+1368,Dessert,Desserts,480,0.862
+1369,Beverage,Fast Food,398,0.126
+1370,Main,North Indian,111,0.89
+1371,Dessert,South Indian,298,0.523
+1372,Main,Desserts,280,0.493
+1373,Dessert,Biryani,290,0.658
+1374,Main,Chinese,127,0.407
+1375,Beverage,Fast Food,275,0.416
+1376,Dessert,Biryani,476,0.89
+1377,Main,Mexican,469,0.568
+1378,Main,Italian,425,0.87
+1379,Side,Italian,118,0.932
+1380,Main,Desserts,266,0.141
+1381,Side,Desserts,299,0.165
+1382,Beverage,Italian,210,0.183
+1383,Side,Desserts,485,0.604
+1384,Side,Desserts,326,0.571
+1385,Main,Biryani,285,0.253
+1386,Side,Chinese,335,0.087
+1387,Main,Chinese,366,0.573
+1388,Main,Biryani,387,0.673
+1389,Main,Fast Food,333,0.52
+1390,Dessert,Fast Food,462,0.263
+1391,Main,Mexican,206,0.6
+1392,Main,Italian,284,0.232
+1393,Dessert,North Indian,464,0.351
+1394,Main,Desserts,137,0.237
+1395,Beverage,Mexican,358,0.291
+1396,Dessert,Chinese,190,0.908
+1397,Beverage,Mexican,235,0.761
+1398,Dessert,Fast Food,81,0.76
+1399,Beverage,North Indian,365,1.0
+1400,Dessert,South Indian,300,0.708
+1401,Side,Mexican,250,0.03
+1402,Main,Desserts,134,0.647
+1403,Beverage,Italian,222,0.911
+1404,Side,Italian,132,0.05
+1405,Dessert,Biryani,496,0.853
+1406,Main,Biryani,446,0.161
+1407,Beverage,Chinese,177,0.216
+1408,Dessert,Fast Food,219,0.725
+1409,Side,North Indian,471,0.281
+1410,Side,Italian,400,0.611
+1411,Side,Biryani,450,0.751
+1412,Beverage,Fast Food,352,0.211
+1413,Side,Mexican,292,0.566
+1414,Beverage,Desserts,469,0.366
+1415,Side,Mexican,271,0.431
+1416,Dessert,North Indian,306,0.419
+1417,Dessert,North Indian,228,0.961
+1418,Beverage,Desserts,418,0.637
+1419,Beverage,North Indian,85,0.678
+1420,Side,Italian,117,0.947
+1421,Beverage,Italian,147,0.35
+1422,Main,Chinese,243,0.963
+1423,Dessert,South Indian,367,0.543
+1424,Dessert,Fast Food,267,0.99
+1425,Side,Italian,434,0.142
+1426,Dessert,Chinese,363,0.261
+1427,Side,Desserts,375,0.541
+1428,Dessert,Desserts,287,0.453
+1429,Side,Italian,490,0.092
+1430,Dessert,Desserts,155,0.273
+1431,Beverage,Biryani,316,0.447
+1432,Side,Chinese,329,0.005
+1433,Side,South Indian,152,0.751
+1434,Dessert,Desserts,89,0.177
+1435,Dessert,Mexican,274,0.757
+1436,Dessert,North Indian,350,0.462
+1437,Main,Mexican,123,0.411
+1438,Side,Fast Food,430,0.357
+1439,Dessert,Fast Food,211,0.314
+1440,Beverage,Desserts,208,0.44
+1441,Side,Biryani,466,0.342
+1442,Main,Italian,195,0.12
+1443,Side,Mexican,451,0.288
+1444,Beverage,South Indian,329,0.137
+1445,Beverage,Biryani,104,0.164
+1446,Main,South Indian,468,0.355
+1447,Beverage,Desserts,443,0.733
+1448,Dessert,Chinese,97,0.106
+1449,Beverage,Biryani,439,0.657
+1450,Beverage,Desserts,321,0.561
+1451,Dessert,North Indian,279,0.827
+1452,Main,Desserts,84,0.099
+1453,Main,Fast Food,116,0.119
+1454,Main,Biryani,428,0.226
+1455,Beverage,Desserts,81,0.739
+1456,Dessert,Chinese,109,0.863
+1457,Dessert,Italian,169,0.789
+1458,Dessert,Fast Food,460,0.819
+1459,Side,Biryani,182,0.97
+1460,Main,Desserts,241,0.05
+1461,Dessert,North Indian,155,0.524
+1462,Side,Desserts,180,0.614
+1463,Main,North Indian,270,0.689
+1464,Side,Mexican,414,0.821
+1465,Side,Chinese,287,0.363
+1466,Beverage,North Indian,96,0.557
+1467,Main,North Indian,245,0.467
+1468,Side,Mexican,341,0.566
+1469,Side,Fast Food,151,0.808
+1470,Side,Mexican,362,0.782
+1471,Beverage,Mexican,242,0.017
+1472,Main,Biryani,137,0.684
+1473,Main,South Indian,105,0.937
+1474,Side,Italian,469,0.161
+1475,Dessert,South Indian,225,0.332
+1476,Main,Biryani,92,0.224
+1477,Dessert,Fast Food,478,0.613
+1478,Beverage,Fast Food,498,0.077
+1479,Beverage,Italian,179,0.681
+1480,Side,Desserts,123,0.815
+1481,Main,Mexican,224,0.899
+1482,Side,North Indian,434,0.355
+1483,Main,Biryani,393,0.538
+1484,Main,Desserts,318,0.288
+1485,Dessert,Chinese,287,0.827
+1486,Side,Italian,425,0.168
+1487,Main,South Indian,366,0.096
+1488,Dessert,Desserts,350,0.731
+1489,Main,Fast Food,124,0.836
+1490,Beverage,Desserts,443,0.916
+1491,Side,Mexican,392,0.286
+1492,Side,South Indian,309,0.531
+1493,Main,Mexican,300,0.398
+1494,Side,Chinese,461,0.146
+1495,Main,Biryani,469,0.943
+1496,Main,Biryani,187,0.379
+1497,Beverage,Biryani,367,0.434
+1498,Beverage,Desserts,457,0.514
+1499,Main,South Indian,291,0.215
+1500,Dessert,Chinese,402,0.828
+1501,Beverage,North Indian,175,0.966
+1502,Dessert,North Indian,376,0.211
+1503,Dessert,Biryani,370,0.947
+1504,Dessert,Biryani,447,0.619
+1505,Main,Chinese,82,0.998
+1506,Dessert,Fast Food,349,0.688
+1507,Main,Chinese,312,0.198
+1508,Side,Chinese,204,0.223
+1509,Beverage,Italian,335,0.917
+1510,Main,Italian,316,0.565
+1511,Beverage,North Indian,153,0.898
+1512,Main,Biryani,393,0.341
+1513,Beverage,North Indian,104,0.662
+1514,Dessert,Desserts,305,0.077
+1515,Beverage,Chinese,164,0.835
+1516,Main,Fast Food,288,0.231
+1517,Dessert,South Indian,411,0.036
+1518,Side,Biryani,410,0.42
+1519,Beverage,South Indian,266,0.583
+1520,Side,North Indian,443,0.314
+1521,Beverage,Desserts,377,0.588
+1522,Main,Italian,325,0.544
+1523,Beverage,Chinese,362,0.566
+1524,Dessert,Fast Food,270,0.375
+1525,Side,Fast Food,459,0.426
+1526,Side,Chinese,96,0.222
+1527,Main,Desserts,371,0.817
+1528,Main,South Indian,287,0.193
+1529,Side,Mexican,254,0.871
+1530,Side,Fast Food,479,0.332
+1531,Beverage,Mexican,259,0.493
+1532,Main,Mexican,274,0.484
+1533,Beverage,Biryani,354,0.216
+1534,Main,Desserts,244,0.76
+1535,Dessert,Mexican,227,0.734
+1536,Beverage,Italian,465,0.408
+1537,Dessert,South Indian,435,0.585
+1538,Beverage,Fast Food,113,0.193
+1539,Side,Biryani,300,0.345
+1540,Dessert,Italian,446,0.297
+1541,Beverage,Chinese,482,0.648
+1542,Dessert,Fast Food,414,0.826
+1543,Main,Desserts,467,0.106
+1544,Main,Italian,422,0.738
+1545,Main,Biryani,403,0.271
+1546,Side,Mexican,377,0.445
+1547,Beverage,Fast Food,147,0.977
+1548,Side,Fast Food,463,0.762
+1549,Main,Mexican,494,0.289
+1550,Main,Desserts,401,0.434
+1551,Side,South Indian,273,0.33
+1552,Main,Desserts,223,0.645
+1553,Beverage,Mexican,494,0.689
+1554,Main,Chinese,454,0.1
+1555,Beverage,South Indian,446,0.818
+1556,Beverage,North Indian,304,0.492
+1557,Dessert,North Indian,126,0.21
+1558,Side,Fast Food,465,0.602
+1559,Dessert,Italian,98,0.126
+1560,Dessert,South Indian,250,0.964
+1561,Beverage,Italian,274,0.676
+1562,Main,Biryani,384,0.683
+1563,Dessert,Biryani,109,0.378
+1564,Dessert,North Indian,175,0.226
+1565,Dessert,South Indian,375,0.324
+1566,Dessert,North Indian,453,0.219
+1567,Main,Biryani,287,0.212
+1568,Main,Italian,321,0.045
+1569,Main,Desserts,241,0.183
+1570,Main,South Indian,91,0.332
+1571,Dessert,South Indian,280,0.623
+1572,Main,South Indian,255,0.028
+1573,Dessert,South Indian,400,0.673
+1574,Dessert,Desserts,490,0.633
+1575,Main,Biryani,273,0.05
+1576,Dessert,Mexican,235,0.166
+1577,Beverage,Desserts,484,0.069
+1578,Side,Mexican,225,0.127
+1579,Side,Desserts,393,0.407
+1580,Dessert,Biryani,115,0.991
+1581,Side,Biryani,206,0.698
+1582,Dessert,Desserts,296,0.308
+1583,Main,Italian,227,0.946
+1584,Beverage,Fast Food,444,0.272
+1585,Beverage,Mexican,228,0.634
+1586,Side,Fast Food,285,0.729
+1587,Dessert,North Indian,166,0.557
+1588,Beverage,Biryani,367,0.813
+1589,Main,North Indian,389,0.918
+1590,Side,Mexican,188,0.894
+1591,Beverage,Desserts,335,0.78
+1592,Beverage,Chinese,432,0.014
+1593,Beverage,North Indian,162,0.148
+1594,Side,Fast Food,367,0.851
+1595,Beverage,Italian,370,0.899
+1596,Main,Biryani,488,0.384
+1597,Side,Mexican,404,0.389
+1598,Main,Desserts,326,0.48
+1599,Dessert,Fast Food,175,0.177
+1600,Beverage,Biryani,423,0.405
+1601,Side,South Indian,95,0.996
+1602,Side,Chinese,272,0.32
+1603,Main,Fast Food,208,0.403
+1604,Main,Italian,405,0.592
+1605,Dessert,Chinese,240,0.632
+1606,Beverage,Mexican,443,0.693
+1607,Main,Italian,152,0.804
+1608,Beverage,Biryani,354,0.73
+1609,Main,Chinese,220,0.674
+1610,Main,Biryani,131,0.492
+1611,Main,Biryani,122,0.196
+1612,Dessert,Desserts,377,0.524
+1613,Beverage,South Indian,486,0.586
+1614,Dessert,North Indian,99,0.652
+1615,Dessert,Fast Food,347,0.474
+1616,Beverage,Biryani,346,0.638
+1617,Beverage,Chinese,373,0.523
+1618,Beverage,Desserts,469,0.252
+1619,Side,North Indian,299,0.898
+1620,Dessert,Desserts,131,0.73
+1621,Dessert,Fast Food,346,0.908
+1622,Dessert,North Indian,475,0.702
+1623,Side,Italian,130,0.911
+1624,Side,Mexican,167,0.924
+1625,Main,North Indian,460,0.702
+1626,Main,Italian,197,0.628
+1627,Dessert,North Indian,86,0.454
+1628,Beverage,Italian,294,0.79
+1629,Side,Italian,314,0.969
+1630,Side,North Indian,133,0.467
+1631,Main,Italian,349,0.162
+1632,Side,Italian,352,0.106
+1633,Side,Biryani,172,0.873
+1634,Side,Desserts,296,0.415
+1635,Side,Chinese,126,0.616
+1636,Side,Italian,399,0.814
+1637,Side,Fast Food,357,0.135
+1638,Main,North Indian,409,0.477
+1639,Beverage,Desserts,460,0.111
+1640,Beverage,Italian,240,0.127
+1641,Main,Italian,497,0.038
+1642,Dessert,Chinese,297,0.215
+1643,Beverage,Biryani,257,0.872
+1644,Beverage,Desserts,332,0.254
+1645,Dessert,South Indian,323,0.079
+1646,Beverage,Desserts,413,0.148
+1647,Dessert,Italian,492,0.143
+1648,Beverage,Chinese,266,0.372
+1649,Main,North Indian,118,0.94
+1650,Side,Desserts,118,0.502
+1651,Side,Biryani,357,0.477
+1652,Dessert,Italian,301,0.36
+1653,Side,Mexican,334,0.941
+1654,Main,Fast Food,425,0.971
+1655,Main,Biryani,149,0.603
+1656,Dessert,Biryani,98,0.516
+1657,Beverage,Biryani,436,0.01
+1658,Side,North Indian,308,0.786
+1659,Side,Chinese,472,0.874
+1660,Dessert,Fast Food,108,0.28
+1661,Side,Mexican,350,0.61
+1662,Beverage,Mexican,251,0.055
+1663,Beverage,Fast Food,250,0.459
+1664,Side,Mexican,265,0.443
+1665,Beverage,Fast Food,457,0.441
+1666,Beverage,South Indian,275,0.353
+1667,Main,Desserts,101,0.218
+1668,Beverage,Biryani,104,0.445
+1669,Main,Fast Food,330,0.958
+1670,Side,Fast Food,491,0.415
+1671,Beverage,Fast Food,344,0.021
+1672,Side,Desserts,294,0.788
+1673,Main,Desserts,409,0.543
+1674,Side,Fast Food,492,0.012
+1675,Beverage,Chinese,345,0.202
+1676,Beverage,Chinese,85,0.385
+1677,Side,Mexican,428,0.483
+1678,Dessert,Desserts,201,0.145
+1679,Dessert,Chinese,164,0.026
+1680,Dessert,Fast Food,95,0.566
+1681,Dessert,North Indian,395,0.258
+1682,Main,North Indian,406,0.098
+1683,Side,South Indian,357,0.541
+1684,Main,Italian,80,0.33
+1685,Dessert,Biryani,279,0.297
+1686,Main,South Indian,91,0.984
+1687,Dessert,South Indian,447,0.681
+1688,Dessert,North Indian,358,0.99
+1689,Beverage,Mexican,104,0.143
+1690,Main,Chinese,413,0.286
+1691,Beverage,Italian,398,0.67
+1692,Beverage,Desserts,234,0.766
+1693,Main,Desserts,299,0.335
+1694,Side,North Indian,402,0.968
+1695,Side,Desserts,359,0.315
+1696,Side,Mexican,348,0.17
+1697,Dessert,Biryani,417,0.798
+1698,Side,South Indian,380,0.475
+1699,Beverage,Italian,193,0.628
+1700,Beverage,Chinese,226,0.993
+1701,Main,South Indian,317,0.962
+1702,Main,Italian,295,0.399
+1703,Beverage,Chinese,454,0.612
+1704,Dessert,Biryani,354,0.334
+1705,Beverage,Italian,427,0.732
+1706,Main,Chinese,107,0.804
+1707,Main,Biryani,256,0.957
+1708,Beverage,South Indian,206,0.416
+1709,Dessert,Biryani,412,0.619
+1710,Dessert,Biryani,229,0.135
+1711,Dessert,Chinese,252,0.133
+1712,Dessert,Fast Food,293,0.88
+1713,Dessert,Mexican,488,0.409
+1714,Side,Fast Food,194,0.669
+1715,Beverage,Chinese,486,0.589
+1716,Main,Chinese,225,0.576
+1717,Main,Mexican,392,0.199
+1718,Beverage,Mexican,167,0.742
+1719,Dessert,Chinese,249,0.473
+1720,Dessert,Italian,426,0.261
+1721,Main,Mexican,188,0.412
+1722,Main,South Indian,375,0.61
+1723,Main,North Indian,422,0.317
+1724,Side,Mexican,171,0.599
+1725,Main,South Indian,104,0.319
+1726,Main,Biryani,410,0.286
+1727,Side,Biryani,154,0.585
+1728,Dessert,Chinese,452,0.472
+1729,Dessert,Chinese,225,0.714
+1730,Dessert,Mexican,423,0.521
+1731,Side,North Indian,232,0.023
+1732,Dessert,Biryani,424,0.316
+1733,Main,Chinese,486,0.43
+1734,Dessert,Biryani,408,0.572
+1735,Beverage,North Indian,497,0.181
+1736,Dessert,Fast Food,481,0.306
+1737,Main,Mexican,213,0.59
+1738,Side,Desserts,440,0.082
+1739,Beverage,Fast Food,89,0.518
+1740,Dessert,South Indian,167,0.4
+1741,Main,Fast Food,94,0.387
+1742,Dessert,North Indian,188,0.799
+1743,Dessert,North Indian,351,0.333
+1744,Main,Italian,148,0.459
+1745,Dessert,Fast Food,225,0.886
+1746,Main,Mexican,339,0.997
+1747,Side,Mexican,174,0.133
+1748,Beverage,Desserts,270,0.231
+1749,Main,Biryani,196,0.001
+1750,Main,Mexican,377,0.859
+1751,Dessert,Mexican,347,0.357
+1752,Dessert,Desserts,152,0.76
+1753,Side,Biryani,391,0.932
+1754,Beverage,Desserts,399,0.646
+1755,Beverage,Mexican,285,0.374
+1756,Main,Fast Food,302,0.692
+1757,Side,Italian,315,0.054
+1758,Main,South Indian,232,0.729
+1759,Beverage,Italian,185,0.726
+1760,Beverage,South Indian,178,0.427
+1761,Side,Italian,271,0.636
+1762,Side,Chinese,461,0.199
+1763,Dessert,Desserts,295,0.825
+1764,Beverage,North Indian,114,0.846
+1765,Main,Chinese,437,0.642
+1766,Side,Chinese,384,0.062
+1767,Beverage,Biryani,311,0.812
+1768,Side,Italian,159,0.809
+1769,Side,North Indian,270,0.926
+1770,Beverage,Chinese,89,0.765
+1771,Main,Biryani,487,0.098
+1772,Side,Mexican,205,0.332
+1773,Main,Biryani,231,0.231
+1774,Beverage,Chinese,461,0.312
+1775,Beverage,Chinese,245,0.005
+1776,Beverage,South Indian,255,0.329
+1777,Dessert,Fast Food,301,0.944
+1778,Beverage,Italian,191,0.313
+1779,Beverage,Fast Food,472,0.987
+1780,Main,Fast Food,279,0.678
+1781,Dessert,Chinese,458,0.638
+1782,Main,Desserts,86,0.717
+1783,Beverage,Desserts,309,0.088
+1784,Beverage,North Indian,202,0.836
+1785,Main,North Indian,257,0.402
+1786,Main,North Indian,266,0.604
+1787,Beverage,Desserts,468,0.981
+1788,Beverage,Italian,254,0.105
+1789,Dessert,Biryani,447,0.697
+1790,Beverage,Fast Food,352,0.304
+1791,Dessert,Fast Food,417,0.408
+1792,Side,South Indian,414,0.071
+1793,Beverage,Fast Food,129,0.631
+1794,Dessert,Fast Food,466,0.63
+1795,Main,North Indian,433,0.776
+1796,Dessert,Mexican,495,0.995
+1797,Dessert,North Indian,348,0.976
+1798,Side,Fast Food,315,0.528
+1799,Main,South Indian,161,0.441
+1800,Main,Fast Food,494,0.122
+1801,Main,Biryani,93,0.983
+1802,Side,South Indian,288,0.451
+1803,Main,Desserts,173,0.415
+1804,Main,Mexican,324,0.818
+1805,Main,Desserts,385,0.649
+1806,Main,Chinese,352,0.277
+1807,Beverage,South Indian,211,0.513
+1808,Side,Biryani,469,0.312
+1809,Main,Mexican,148,0.921
+1810,Dessert,Chinese,184,0.571
+1811,Main,Mexican,264,0.105
+1812,Beverage,Italian,421,0.844
+1813,Side,South Indian,236,0.12
+1814,Side,North Indian,97,0.723
+1815,Beverage,North Indian,80,0.119
+1816,Dessert,Mexican,161,0.073
+1817,Beverage,Desserts,240,0.719
+1818,Main,Fast Food,307,0.918
+1819,Side,Desserts,369,0.054
+1820,Side,Desserts,135,0.625
+1821,Dessert,South Indian,261,0.341
+1822,Main,Chinese,374,0.815
+1823,Main,Fast Food,225,0.866
+1824,Beverage,Biryani,329,0.535
+1825,Dessert,Chinese,150,0.483
+1826,Side,Fast Food,375,0.279
+1827,Side,North Indian,147,0.992
+1828,Dessert,South Indian,442,0.267
+1829,Side,Biryani,88,0.007
+1830,Dessert,South Indian,263,0.819
+1831,Dessert,Italian,490,0.001
+1832,Main,Biryani,320,0.137
+1833,Dessert,Fast Food,162,0.428
+1834,Main,Fast Food,395,0.417
+1835,Side,Mexican,101,0.977
+1836,Side,Mexican,121,0.107
+1837,Beverage,Biryani,191,0.709
+1838,Side,North Indian,373,0.32
+1839,Main,Fast Food,189,0.916
+1840,Beverage,Desserts,454,0.124
+1841,Dessert,South Indian,370,0.761
+1842,Main,Italian,420,0.545
+1843,Main,North Indian,258,0.477
+1844,Main,Mexican,95,0.169
+1845,Main,Biryani,247,0.212
+1846,Dessert,North Indian,179,0.935
+1847,Beverage,North Indian,456,0.803
+1848,Beverage,Italian,260,0.284
+1849,Beverage,South Indian,381,0.953
+1850,Side,Biryani,95,0.16
+1851,Beverage,South Indian,89,0.194
+1852,Main,Mexican,219,0.796
+1853,Dessert,North Indian,419,0.663
+1854,Beverage,Mexican,137,0.087
+1855,Side,Biryani,124,0.186
+1856,Beverage,South Indian,470,0.261
+1857,Beverage,South Indian,176,0.043
+1858,Main,Fast Food,271,0.116
+1859,Main,Mexican,209,0.764
+1860,Main,Desserts,166,0.62
+1861,Dessert,Biryani,492,0.343
+1862,Beverage,Chinese,422,0.633
+1863,Main,North Indian,248,0.918
+1864,Beverage,South Indian,111,0.697
+1865,Beverage,Fast Food,184,0.335
+1866,Side,Italian,303,0.926
+1867,Side,Fast Food,169,0.596
+1868,Dessert,Mexican,205,0.242
+1869,Main,South Indian,194,0.237
+1870,Side,Chinese,283,0.601
+1871,Main,Desserts,94,0.759
+1872,Dessert,North Indian,399,0.469
+1873,Side,South Indian,209,0.378
+1874,Side,Fast Food,92,0.343
+1875,Beverage,Italian,357,0.072
+1876,Side,North Indian,282,0.056
+1877,Main,Desserts,196,0.387
+1878,Main,Desserts,445,0.298
+1879,Main,Desserts,308,0.849
+1880,Dessert,North Indian,397,0.812
+1881,Dessert,North Indian,352,0.162
+1882,Dessert,Biryani,247,0.715
+1883,Main,Mexican,481,0.884
+1884,Dessert,South Indian,444,0.877
+1885,Side,Desserts,291,0.916
+1886,Side,North Indian,152,0.89
+1887,Main,Fast Food,211,0.952
+1888,Dessert,Desserts,455,0.579
+1889,Dessert,North Indian,284,0.257
+1890,Beverage,Italian,326,0.744
+1891,Dessert,South Indian,296,0.691
+1892,Side,Italian,417,0.829
+1893,Beverage,South Indian,377,0.554
+1894,Dessert,North Indian,155,0.812
+1895,Beverage,Chinese,442,0.796
+1896,Side,Chinese,279,0.794
+1897,Main,Biryani,342,0.339
+1898,Dessert,Desserts,487,0.845
+1899,Side,North Indian,128,0.02
+1900,Side,Desserts,223,0.45
+1901,Main,Fast Food,427,0.619
+1902,Dessert,Desserts,150,0.749
+1903,Beverage,South Indian,169,0.596
+1904,Main,South Indian,200,0.483
+1905,Beverage,Chinese,147,0.715
+1906,Beverage,South Indian,477,0.806
+1907,Main,Italian,297,0.525
+1908,Main,Biryani,295,0.681
+1909,Dessert,South Indian,228,0.206
+1910,Dessert,Desserts,145,0.022
+1911,Beverage,Fast Food,284,0.663
+1912,Side,Desserts,459,0.738
+1913,Dessert,Chinese,125,0.6
+1914,Dessert,Desserts,401,0.856
+1915,Side,Desserts,418,0.342
+1916,Main,Biryani,213,0.497
+1917,Dessert,Biryani,97,0.328
+1918,Beverage,Biryani,301,0.326
+1919,Dessert,Fast Food,127,0.584
+1920,Dessert,Chinese,132,0.088
+1921,Dessert,Fast Food,148,0.182
+1922,Dessert,Chinese,457,0.74
+1923,Main,Mexican,88,0.635
+1924,Main,Biryani,96,0.518
+1925,Dessert,Mexican,456,0.56
+1926,Dessert,South Indian,460,0.435
+1927,Side,Fast Food,93,0.696
+1928,Side,Italian,198,0.259
+1929,Main,South Indian,201,0.101
+1930,Beverage,Biryani,302,0.532
+1931,Dessert,Fast Food,83,0.175
+1932,Side,South Indian,164,0.617
+1933,Dessert,South Indian,276,0.124
+1934,Dessert,North Indian,409,0.592
+1935,Dessert,Mexican,386,0.487
+1936,Main,Fast Food,219,0.49
+1937,Dessert,South Indian,218,0.136
+1938,Dessert,South Indian,291,0.257
+1939,Dessert,Mexican,441,0.436
+1940,Side,Desserts,321,0.277
+1941,Main,Italian,385,0.07
+1942,Dessert,Desserts,422,0.502
+1943,Main,South Indian,373,0.037
+1944,Dessert,Biryani,123,0.852
+1945,Side,South Indian,469,0.553
+1946,Side,Biryani,487,0.325
+1947,Dessert,Desserts,484,0.518
+1948,Main,North Indian,461,0.458
+1949,Main,Chinese,97,0.075
+1950,Main,Italian,431,0.846
+1951,Side,Chinese,153,0.505
+1952,Dessert,South Indian,111,0.981
+1953,Main,Chinese,358,0.036
+1954,Dessert,Desserts,461,0.383
+1955,Beverage,Desserts,311,0.944
+1956,Side,South Indian,254,0.422
+1957,Side,Italian,370,0.861
+1958,Main,Biryani,481,0.332
+1959,Dessert,Desserts,460,0.885
+1960,Main,South Indian,422,0.767
+1961,Beverage,South Indian,265,0.565
+1962,Main,Fast Food,92,0.701
+1963,Dessert,South Indian,482,0.685
+1964,Side,Chinese,358,0.265
+1965,Dessert,North Indian,219,0.925
+1966,Main,North Indian,471,0.172
+1967,Dessert,Mexican,489,0.546
+1968,Main,Chinese,364,0.22
+1969,Dessert,Chinese,265,0.515
+1970,Dessert,South Indian,187,0.964
+1971,Main,Mexican,337,0.011
+1972,Beverage,South Indian,167,0.346
+1973,Beverage,Desserts,333,0.766
+1974,Dessert,Fast Food,476,0.649
+1975,Side,Italian,412,0.272
+1976,Side,South Indian,222,0.202
+1977,Beverage,Fast Food,119,0.402
+1978,Beverage,Fast Food,222,0.184
+1979,Main,Biryani,144,0.209
+1980,Dessert,South Indian,230,0.326
+1981,Dessert,Mexican,316,0.443
+1982,Beverage,Desserts,230,0.952
+1983,Side,Mexican,334,0.426
+1984,Dessert,Fast Food,388,0.318
+1985,Dessert,Italian,169,0.817
+1986,Dessert,North Indian,299,0.505
+1987,Main,Biryani,323,0.388
+1988,Dessert,Chinese,276,0.977
+1989,Side,Mexican,182,0.941
+1990,Dessert,South Indian,157,0.099
+1991,Side,Italian,260,0.332
+1992,Dessert,North Indian,279,0.924
+1993,Beverage,South Indian,250,0.798
+1994,Side,Fast Food,340,0.399
+1995,Side,Chinese,89,0.304
+1996,Dessert,Fast Food,481,0.047
+1997,Dessert,North Indian,294,0.377
+1998,Dessert,Mexican,88,0.87
+1999,Side,Chinese,498,0.543
+2000,Main,Fast Food,305,0.756
